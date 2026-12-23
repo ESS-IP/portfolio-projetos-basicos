@@ -1,48 +1,120 @@
-# Portfólio Full Stack | ESS-IP
+# 👨‍💻 Portfólio Full Stack | ESS-IP
 
-Olá! Sou um desenvolvedor em formação, interessado em criar aplicações web que resolvam problemas do dia a dia. Este repositório reúne três projetos práticos para demonstrar fundamentos de Front-end, Back-end, APIs REST e persistência de dados.
+Olá! Sou um desenvolvedor em formação, graduado em Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento web e criação de soluções práticas.
 
-## Projetos
+Este repositório reúne três projetos Full Stack desenvolvidos com Python, FastAPI, SQLite, HTML, CSS e JavaScript.
 
-| Projeto | O que faz | Front-end | Back-end |
-|---|---|---|---|
-| [01 — Gerenciador de Tarefas](./01-gerenciador-tarefas/) | Cadastrar, listar, concluir, reabrir e excluir tarefas. | HTML, CSS e JavaScript | Python, FastAPI e SQLite |
-| [02 — Agenda de Contatos](./02-agenda-contatos/) | Gerenciar contatos, validar dados e pesquisar por nome ou e-mail. | HTML, CSS e JavaScript | Python, FastAPI e SQLite |
-| [03 — Controle de Estoque](./03-controle-estoque/) | Cadastrar produtos, acompanhar quantidades e identificar estoque baixo. | HTML, CSS e JavaScript | Python, FastAPI e SQLite |
-
-## Tecnologias
-
-- **Front-end:** HTML5, CSS3 e JavaScript.
-- **Back-end:** Python e FastAPI.
-- **Banco de dados:** SQLite e SQLAlchemy.
-- **Validação:** Pydantic.
-- **Conceitos:** API REST, CRUD, requisições HTTP, organização de pastas e tratamento básico de erros.
-
-## Como executar
-
-Cada projeto é independente e possui seu próprio `README.md`. Em geral, é necessário ter Python 3.10 ou superior.
-
-1. Abra o terminal na pasta `backend` do projeto desejado.
-2. Crie e ative um ambiente virtual.
-3. Instale as dependências: `python -m pip install -r requirements.txt`.
-4. Inicie a aplicação: `python -m uvicorn app.main:app --reload`.
-5. Acesse `http://127.0.0.1:8000`.
-6. Consulte a documentação da API em `http://127.0.0.1:8000/docs`.
-
-Consulte o README de cada projeto para os comandos completos no Windows/PowerShell.
-
-## Capturas de tela
-
-As capturas reais serão adicionadas após executar cada aplicação. Veja as orientações em [`assets/screenshots/README.md`](./assets/screenshots/README.md).
-
-## Objetivo
-
-Este portfólio é um espaço de aprendizado e evolução. Os projetos demonstram conhecimentos fundamentais e podem receber melhorias futuras, como testes automatizados, autenticação e deploy.
-
-## Contato
-
-- GitHub: [@ESS-IP](https://github.com/ESS-IP)
+Meu objetivo é aplicar e aprimorar meus conhecimentos em desenvolvimento Front-end, Back-end, APIs REST e bancos de dados.
 
 ---
 
-*Projetos desenvolvidos para estudo e portfólio. Não foram projetados para uso em produção sem melhorias adicionais de segurança, testes e configuração.*
+## 🚀 Projetos desenvolvidos
+
+### 01. Gerenciador de Tarefas
+
+Sistema web para organização e gerenciamento de tarefas.
+
+**Funcionalidades:**
+- Cadastro de tarefas.
+- Listagem de tarefas.
+- Conclusão e reabertura.
+- Exclusão de tarefas.
+- Persistência de dados no banco SQLite.
+
+**Tecnologias:** HTML, CSS, JavaScript, Python, FastAPI e SQLite.
+
+### 02. Agenda de Contatos
+
+Sistema para gerenciamento de contatos pessoais ou profissionais.
+
+**Funcionalidades:**
+- Cadastro de contatos.
+- Edição e exclusão.
+- Pesquisa por nome ou e-mail.
+- Validação de e-mail.
+- Persistência de dados.
+
+**Tecnologias:** HTML, CSS, JavaScript, Python, FastAPI e SQLite.
+
+### 03. Controle de Estoque
+
+Sistema para gerenciamento básico de produtos e quantidades.
+
+**Funcionalidades:**
+- Cadastro de produtos.
+- Controle de quantidades.
+- Gerenciamento de preços.
+- Identificação de estoque baixo.
+- Persistência de dados.
+
+**Tecnologias:** HTML, CSS, JavaScript, Python, FastAPI e SQLite.
+
+---
+
+## 🖥️ Tecnologias e ferramentas
+
+| Área | Tecnologias |
+|---|---|
+| Front-end | HTML5, CSS3, JavaScript |
+| Back-end | Python, FastAPI |
+| Banco de dados | SQLite, SQLAlchemy |
+| Validação | Pydantic |
+| Ferramentas | Git, GitHub, VS Code |
+| Conceitos | API REST, CRUD, HTTP |
+
+---
+
+## 📸 Capturas de tela
+
+As imagens abaixo demonstram as interfaces dos projetos em execução.
+
+### Gerenciador de Tarefas
+
+![Gerenciador de Tarefas](./assets/screenshots/Captura%20de%20tela%202026-12-23%20033709.png)
+
+### Agenda de Contatos
+
+![Agenda de Contatos](./assets/screenshots/Captura%20de%20tela%202026-12-23%20033733.png)
+
+### Controle de Estoque
+
+![Controle de Estoque](./assets/screenshots/Captura%20de%20tela%202026-12-23%20164009.png)
+
+### Captura adicional
+
+![Captura adicional](./assets/screenshots/Captura%20de%20tela%202026-12-23%20164017.png)
+
+---
+
+## ⚙️ Como executar
+
+Cada projeto possui seu próprio ambiente e backend.
+
+1. Entre na pasta `backend` do projeto desejado.
+2. Crie um ambiente virtual com `python -m venv .venv`.
+3. Ative o ambiente virtual.
+4. Instale as dependências com `pip install -r requirements.txt`.
+5. Inicie o servidor com `python -m uvicorn app.main:app --reload`.
+6. Acesse `http://127.0.0.1:8000`.
+7. Consulte a documentação da API em `http://127.0.0.1:8000/docs`.
+
+Consulte o README individual de cada projeto para instruções específicas.
+
+---
+
+## 🎯 Objetivos de aprendizado
+
+- Desenvolver aplicações Full Stack.
+- Criar e consumir APIs REST.
+- Implementar operações CRUD.
+- Trabalhar com bancos de dados relacionais.
+- Organizar projetos de software.
+- Utilizar Git e GitHub para versionamento.
+
+## 📬 Contato
+
+- **GitHub:** [@ESS-IP](https://github.com/ESS-IP)
+
+---
+
+*Projetos desenvolvidos para fins de aprendizado e demonstração de conhecimentos em desenvolvimento de software. Melhorias contínuas fazem parte da evolução deste portfólio.*
