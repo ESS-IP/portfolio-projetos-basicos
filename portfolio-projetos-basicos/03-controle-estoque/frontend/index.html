@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cadastro de produtos com quantidade, preço e alerta de estoque baixo.">
+  <title>Controle de Estoque</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+
+<header class="hero">
+  <p class="eyebrow">PROJETO 03 · FULL STACK</p>
+  <h1>Controle de estoque</h1>
+  <p>Acompanhe produtos, quantidades e valores em um só lugar.</p>
+</header>
+<main class="container">
+  <section class="stats">
+    <article class="stat"><span>Produtos cadastrados</span><strong id="total-products">0</strong></article>
+    <article class="stat"><span>Unidades em estoque</span><strong id="total-units">0</strong></article>
+    <article class="stat"><span>Itens com estoque baixo</span><strong id="low-stock">0</strong></article>
+  </section>
+  <section class="panel">
+    <h2 id="form-title">Cadastrar produto</h2>
+    <form id="item-form">
+      <label for="name">Nome do produto</label><input id="name" required minlength="2" maxlength="120" placeholder="Ex.: Teclado USB">
+      <div class="two-columns">
+        <div><label for="sku">Código (SKU)</label><input id="sku" required minlength="2" maxlength="40" placeholder="TEC-001"></div>
+        <div><label for="quantity">Quantidade</label><input id="quantity" type="number" min="0" step="1" required value="0"></div>
+      </div>
+      <label for="price">Preço unitário (R$)</label><input id="price" type="number" min="0" step="0.01" required value="0">
+      <div class="form-actions"><button type="submit" id="submit-button">Salvar produto</button><button type="button" id="cancel-edit" class="secondary hidden">Cancelar edição</button></div>
+      <p id="feedback" class="feedback" role="status"></p>
+    </form>
+  </section>
+  <section class="list-section">
+    <div class="section-heading"><h2>Produtos</h2><span id="count" class="count">0 itens</span></div>
+    <div id="items" class="items"></div>
+  </section>
+</main>
+
+<footer><p>Projeto de estudo · API FastAPI + SQLite</p></footer>
+</body>
+</html>

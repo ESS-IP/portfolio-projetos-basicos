@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aplicação para criar, listar, concluir, editar e excluir tarefas.">
+  <title>Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+
+<header class="hero">
+  <p class="eyebrow">PROJETO 01 · FULL STACK</p>
+  <h1>Minhas tarefas</h1>
+  <p>Organize pequenas atividades e acompanhe seu progresso.</p>
+</header>
+<main class="container">
+  <section class="panel">
+    <h2>Nova tarefa</h2>
+    <form id="item-form">
+      <label for="title">Título</label>
+      <input id="title" maxlength="120" required minlength="2" placeholder="Ex.: Estudar Python">
+      <label for="description">Descrição</label>
+      <textarea id="description" maxlength="500" rows="3" placeholder="Detalhes (opcional)"></textarea>
+      <button type="submit">Adicionar tarefa</button>
+      <p id="feedback" class="feedback" role="status"></p>
+    </form>
+  </section>
+  <section class="list-section">
+    <div class="section-heading"><h2>Lista de tarefas</h2><span id="count" class="count">0 itens</span></div>
+    <div id="items" class="items"></div>
+  </section>
+</main>
+
+<footer><p>Projeto de estudo · API FastAPI + SQLite</p></footer>
+</body>
+</html>
