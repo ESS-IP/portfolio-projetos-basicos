@@ -1,92 +1,48 @@
-# Portfólio Full Stack — Projetos Básicos
+# Portfólio Full Stack | ESS-IP
 
-Três projetos pequenos e completos para demonstrar fundamentos de desenvolvimento Front-end e Back-end.
+Olá! Sou um desenvolvedor em formação, interessado em criar aplicações web que resolvam problemas do dia a dia. Este repositório reúne três projetos práticos para demonstrar fundamentos de Front-end, Back-end, APIs REST e persistência de dados.
 
 ## Projetos
 
-| Projeto | Front-end | Back-end | Conceitos demonstrados |
+| Projeto | O que faz | Front-end | Back-end |
 |---|---|---|---|
-| 01 — Gerenciador de Tarefas | HTML, CSS, JavaScript | Python, FastAPI, SQLite | CRUD, formulários, eventos, API REST |
-| 02 — Agenda de Contatos | HTML, CSS, JavaScript | Python, FastAPI, SQLite | validação, busca, filtros, CRUD |
-| 03 — Controle de Estoque | HTML, CSS, JavaScript | Python, FastAPI, SQLite | CRUD, regras de negócio, cálculos, atualização de dados |
+| [01 — Gerenciador de Tarefas](./01-gerenciador-tarefas/) | Cadastrar, listar, concluir, reabrir e excluir tarefas. | HTML, CSS e JavaScript | Python, FastAPI e SQLite |
+| [02 — Agenda de Contatos](./02-agenda-contatos/) | Gerenciar contatos, validar dados e pesquisar por nome ou e-mail. | HTML, CSS e JavaScript | Python, FastAPI e SQLite |
+| [03 — Controle de Estoque](./03-controle-estoque/) | Cadastrar produtos, acompanhar quantidades e identificar estoque baixo. | HTML, CSS e JavaScript | Python, FastAPI e SQLite |
 
-Os projetos são independentes. Cada pasta contém seu próprio front-end, back-end, banco SQLite e instruções.
+## Tecnologias
 
-## Requisitos
+- **Front-end:** HTML5, CSS3 e JavaScript.
+- **Back-end:** Python e FastAPI.
+- **Banco de dados:** SQLite e SQLAlchemy.
+- **Validação:** Pydantic.
+- **Conceitos:** API REST, CRUD, requisições HTTP, organização de pastas e tratamento básico de erros.
 
-- Windows 10/11
-- Python 3.10 ou superior
-- Navegador atualizado
-- Git (para publicar no GitHub)
+## Como executar
 
-## Como executar qualquer projeto
+Cada projeto é independente e possui seu próprio `README.md`. Em geral, é necessário ter Python 3.10 ou superior.
 
-1. Abra o PowerShell.
-2. Entre na pasta do projeto e depois na pasta `backend`. Exemplo:
+1. Abra o terminal na pasta `backend` do projeto desejado.
+2. Crie e ative um ambiente virtual.
+3. Instale as dependências: `python -m pip install -r requirements.txt`.
+4. Inicie a aplicação: `python -m uvicorn app.main:app --reload`.
+5. Acesse `http://127.0.0.1:8000`.
+6. Consulte a documentação da API em `http://127.0.0.1:8000/docs`.
 
-   ```powershell
-   cd caminho\portfolio-projetos-basicos\01-gerenciador-tarefas\backend
-   ```
+Consulte o README de cada projeto para os comandos completos no Windows/PowerShell.
 
-3. Crie e ative o ambiente virtual:
+## Capturas de tela
 
-   ```powershell
-   python -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   ```
+As capturas reais serão adicionadas após executar cada aplicação. Veja as orientações em [`assets/screenshots/README.md`](./assets/screenshots/README.md).
 
-   Se o PowerShell bloquear a ativação, execute nesta janela:
+## Objetivo
 
-   ```powershell
-   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-   .\.venv\Scripts\Activate.ps1
-   ```
+Este portfólio é um espaço de aprendizado e evolução. Os projetos demonstram conhecimentos fundamentais e podem receber melhorias futuras, como testes automatizados, autenticação e deploy.
 
-4. Instale as dependências:
+## Contato
 
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
+- GitHub: [@ESS-IP](https://github.com/ESS-IP)
 
-5. Inicie a API:
+---
 
-   ```powershell
-   python -m uvicorn app.main:app --reload
-   ```
-
-6. Abra no navegador:
-
-   - Aplicação: `http://127.0.0.1:8000`
-   - Documentação interativa da API: `http://127.0.0.1:8000/docs`
-
-O front-end é servido pelo próprio FastAPI, então não é necessário iniciar outro servidor.
-
-## Publicar no GitHub
-
-Crie um repositório no GitHub. Na pasta raiz deste pacote, execute:
-
-```powershell
-git init
-git add .
-git commit -m "Adiciona portfólio com três projetos full stack"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/portfolio-projetos-basicos.git
-git push -u origin main
-```
-
-Substitua `SEU-USUARIO` pelo seu usuário do GitHub.
-
-## Boas práticas incluídas
-
-- Separação entre `frontend` e `backend`
-- API REST com operações GET, POST, PUT e DELETE
-- Banco de dados SQLite
-- Validação básica de dados com Pydantic
-- Tratamento de erros HTTP
-- Interface responsiva
-- JavaScript usando `fetch` para consumir a API
-- Arquivo `.gitignore`
-
-## Observação
-
-Estes são projetos de portfólio para estudo. Não incluem autenticação, controle de acesso ou proteção para uso em produção. Antes de publicar, confira se não colocou senhas, tokens ou dados pessoais reais.
+*Projetos desenvolvidos para estudo e portfólio. Não foram projetados para uso em produção sem melhorias adicionais de segurança, testes e configuração.*
